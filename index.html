@@ -25,13 +25,105 @@
   </head>
   <body>
     <div class="page">
-      Testando...
-      <header class="header"></header>
-      <main class="content">
-        <section class="recips"></section>
-        <section class="reservation"></section>
+      <header class="header">
+        <nav class="nav">
+          <img
+            src="./images/logo_coffeeshop_dark.svg"
+            alt="Logotipo coffeeshop"
+            class="nav__logo"
+          />
+          <div class="nav__links">
+            <a class="nav__link" href="#receitas">Receitas</a>
+            <a class="nav__link">Reservar uma mesa</a>
+            <a class="nav__link">Contatos</a>
+          </div>
+        </nav>
+        <div class="header__content">
+          <div>
+            <h1 class="header__title">
+              <span class="header__span-accent">Café especial</span>
+              <span>na biblioteca Triple Peaks</span>
+            </h1>
+            <p class="header__description">
+              Esta é nossa zona de estudo! Temos aquele cafezinho para energizar
+              você e vibrações aconchegantes para soltar a criatividade.
+            </p>
+            <img
+              src="./images/inside_coffee_shop.png"
+              alt="dentro do café"
+              class="header__image"
+            />
+          </div>
+        </div>
+        <div class="footer">
+          <div class="header__footer">
+            <div class="header__footer-hours">
+              <p>Horários:</p>
+              <p>Segunda a sexta (10:00 – 19:00)</p>
+              <p>Sábado a domingo (11:00 - 18:00)</p>
+            </div>
+            <div class="header__footer-final">
+              <p>200 Success Avenue, a cidade de Triple Peaks</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="recipes">
+          <div>
+            <h1 class="title" id="receitas">Receitas</h1>
+            <h2 class="subtitle">
+              Confira algumas receitas que coletamos para seu lanchinho caseiro:
+            </h2>
+          </div>
+          <div class="videos">
+            <div class="video-item">
+              <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/j6VlT_jUVPc?si=oovCDM5212LxBsez"
+                title="Receitas Aeropress"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <p class="video__description">Receita Aeropress ~5 min</p>
+            </div>
+            <div class="video-item">
+              <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/st571DYYTR8?si=htU3iZEac5E1nV0e"
+                title="Receitas de Prença Francesa"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <p class="video__description">
+                Receita de Prensa Francesa ~15 min
+              </p>
+            </div>
+          </div>
+        </section>
       </main>
-      <footer class="footer"></footer>
     </div>
   </body>
 </html>
