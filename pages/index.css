@@ -46,7 +46,7 @@
   right: 5px;
 }
 
-.header__footer {
+.footer {
   display: flex;
   flex-direction: column;
   padding-left: 80px;
@@ -60,12 +60,12 @@
   color: #838383;
 }
 
-.header__footer-hours {
+.footer__hours {
   display: flex;
   flex-direction: column;
 }
 
-.header__footer-final {
+.footer__final {
   display: flex;
   flex-direction: row-reverse;
   margin-right: 80px;
@@ -166,7 +166,7 @@ span {
   gap: 40px;
 }
 
-.video__description {
+.video-item__description {
   font-family: "Inter";
   font-style: normal;
   font-weight: 500;
