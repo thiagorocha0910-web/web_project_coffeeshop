@@ -125,7 +125,7 @@ span {
   height: 100vh;
 }
 
-.recipes__videos {
+.recipes {
   background-color: #0a2750;
   background-image: url(../images/background_recipes.svg);
   background-repeat: no-repeat;
@@ -162,7 +162,7 @@ span {
   max-width: 438px;
 }
 
-.videos {
+.recipes__videos {
   display: flex;
   justify-content: center;
   align-items: center;
