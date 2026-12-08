@@ -46,7 +46,7 @@
   right: 5px;
 }
 
-.footer {
+.header__footer {
   display: flex;
   flex-direction: column;
   padding-left: 80px;
