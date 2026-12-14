@@ -71,6 +71,9 @@
   margin-right: 80px;
 }
 
+.header__paragraph {
+}
+
 .nav {
   display: flex;
   justify-content: space-between;
@@ -138,7 +141,7 @@ span {
   padding-bottom: 215px;
 }
 
-.title {
+.recipes__title {
   font-family: "Inter";
   font-style: normal;
   font-weight: 500;
@@ -150,7 +153,7 @@ span {
   max-width: 580px;
 }
 
-.subtitle {
+.recipes__subtitle {
   font-family: "Noto serif";
   font-style: normal;
   font-weight: normal;
