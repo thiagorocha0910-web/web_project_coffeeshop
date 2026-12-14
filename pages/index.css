@@ -60,12 +60,12 @@
   color: #838383;
 }
 
-.footer__hours {
+.header__hours {
   display: flex;
   flex-direction: column;
 }
 
-.footer__final {
+.header__final {
   display: flex;
   flex-direction: row-reverse;
   margin-right: 80px;
@@ -177,4 +177,7 @@ span {
   font-size: 20px;
   line-height: 30px;
   color: #fff;
+}
+
+.footer {
 }
